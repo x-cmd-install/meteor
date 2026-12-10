@@ -14,11 +14,11 @@ x install meteor
 
 ## Code insight
 
-Total: **1,661** lines of code across **24** files in the top 5 languages.
+Total: **1,680** lines of code across **24** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,654 | 48 | 222 | 22 |
+| Go | 1,673 | 48 | 224 | 22 |
 | Makefile | 7 | 0 | 2 | 1 |
 | Markdown | 0 | 71 | 34 | 1 |
 
@@ -30,7 +30,7 @@ Total: **1,661** lines of code across **24** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.31.0` (2026-04-03)
-- **Last commit**: 2026-04-03
+- **Last commit**: 2026-12-10
 - **Assets in release**: 9
 
 ## Popularity
@@ -39,18 +39,18 @@ Total: **1,661** lines of code across **24** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 49 · **Merged PRs**: 52 · **Open PRs**: 4 · **Closed issues**: 27 · **Open issues**: 4 · **Commits**: 257
+- **Releases**: 49 · **Merged PRs**: 53 · **Open PRs**: 5 · **Closed issues**: 28 · **Open issues**: 3 · **Commits**: 260
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-14 | 1 | 1 | 2 | 1 | 3 | 6 |
-| last720d | 2024-12-19 | 9 | 24 | 4 | 10 | 4 | 84 |
+| 30d | 2026-11-10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-11 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-13 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 360d | 2025-12-15 | 1 | 2 | 3 | 2 | 2 | 8 |
+| last720d | 2024-12-20 | 8 | 25 | 5 | 11 | 3 | 80 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for meteor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:26:30Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:38:00Z._
