@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3215328,
       "digest": "sha256:5f539128228bbc0baacb4842a78454a1a2f969c9022c595969cd05b9c742d197",
-      "download_count": 15,
+      "download_count": 19,
       "created_at": "2026-12-11T17:45:27Z",
       "updated_at": "2026-12-11T17:45:28Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-darwin-arm64.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3426671,
       "digest": "sha256:666f4bf49e2d092f9f0dbb277fd28037129aacdbcd087d3151f4a6def5ccb623",
-      "download_count": 18,
+      "download_count": 23,
       "created_at": "2026-12-11T17:45:29Z",
       "updated_at": "2026-12-11T17:45:29Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-linux-amd64.zip"
