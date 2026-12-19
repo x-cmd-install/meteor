@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3426671,
       "digest": "sha256:666f4bf49e2d092f9f0dbb277fd28037129aacdbcd087d3151f4a6def5ccb623",
-      "download_count": 29,
+      "download_count": 32,
       "created_at": "2026-12-11T17:45:29Z",
       "updated_at": "2026-12-11T17:45:29Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-linux-amd64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3582452,
       "digest": "sha256:b749c56231effb8e9e05ae6e884a5ba1cf987ffcf6e5275dc49901e6acaaa5b6",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-11T17:45:27Z",
       "updated_at": "2026-12-11T17:45:28Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-windows-amd64.zip"
