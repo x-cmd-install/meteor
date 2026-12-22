@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 3426671,
       "digest": "sha256:666f4bf49e2d092f9f0dbb277fd28037129aacdbcd087d3151f4a6def5ccb623",
-      "download_count": 39,
+      "download_count": 40,
       "created_at": "2026-12-11T17:45:29Z",
       "updated_at": "2026-12-11T17:45:29Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-linux-amd64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3569992,
       "digest": "sha256:c292f8f9eb7c09fa237e22037ff21547ad1abd603f9aa47884d97805b63ee11c",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-11T17:45:27Z",
       "updated_at": "2026-12-11T17:45:28Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-windows-386.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3582452,
       "digest": "sha256:b749c56231effb8e9e05ae6e884a5ba1cf987ffcf6e5275dc49901e6acaaa5b6",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-11T17:45:27Z",
       "updated_at": "2026-12-11T17:45:28Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-windows-amd64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3205853,
       "digest": "sha256:534d74270317188c8a6b24352a7a4f6b3bae88d857bbde6a9f9e4e4ba71ad664",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-11T17:45:27Z",
       "updated_at": "2026-12-11T17:45:28Z",
       "browser_download_url": "https://github.com/stefanlogue/meteor/releases/download/v0.33.0/meteor-windows-arm64.zip"
