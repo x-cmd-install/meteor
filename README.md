@@ -45,12 +45,12 @@ Total: **3,005** lines of code across **32** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 12 | 1 | 5 | 0 | 36 |
-| last60d | 2026-10-28 | 3 | 12 | 1 | 5 | 0 | 36 |
-| 90d | 2026-09-28 | 3 | 12 | 1 | 5 | 0 | 36 |
-| last180d | 2026-06-30 | 3 | 12 | 1 | 5 | 0 | 36 |
-| 360d | 2026-01-01 | 4 | 14 | 2 | 7 | 1 | 44 |
-| last720d | 2025-01-06 | 11 | 37 | 4 | 17 | 2 | 125 |
+| 30d | 2026-11-28 | 3 | 12 | 1 | 5 | 0 | 36 |
+| last60d | 2026-10-29 | 3 | 12 | 1 | 5 | 0 | 36 |
+| 90d | 2026-09-29 | 3 | 12 | 1 | 5 | 0 | 36 |
+| last180d | 2026-07-01 | 3 | 12 | 1 | 5 | 0 | 36 |
+| 360d | 2026-01-02 | 4 | 14 | 2 | 7 | 1 | 44 |
+| last720d | 2025-01-07 | 11 | 37 | 4 | 17 | 2 | 125 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for meteor lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:17:36Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:11:51Z._
